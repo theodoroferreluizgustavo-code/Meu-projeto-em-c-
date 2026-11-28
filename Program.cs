@@ -1,26 +1,33 @@
-﻿Console.WriteLine("Digite seu nome!");
-Console.ReadLine();
-Console.WriteLine("Agora Digite Sua Idade!");
-int a = int.Parse(Console.ReadLine());
+﻿Console.WriteLine("Digite seu nome");
+var name = Console.ReadLine();
+Console.WriteLine("Digite sua Idade");
+var age = Console.ReadLine();
+Console.WriteLine("Agora digite sua 1 nota");
+double nota1 = double.Parse(Console.ReadLine());
+Console.WriteLine("Agora Digite sua 2 nota");
+double nota2 = double.Parse(Console.ReadLine());
 
-if (a >=18)
+var resultado = (nota1 + nota2) / 2;
+
+if (resultado >= 7)
 {
-    Console.WriteLine("Você é um adulto!");
+    Console.WriteLine("Você esta aprovaodo");
 }
 
-else if (a <= 17 && a >=13)
+else if (resultado >=5 && resultado < 7)
 {
-    Console.WriteLine("Você é um Adolecente!");
+    Console.WriteLine("Você esta de recuperação");
 }
 
 else
 {
-    Console.WriteLine("Você é uma criança");
+    Console.WriteLine("Você Bombo");
 }
-Console.WriteLine("Agora coloca dois numero aletorio ai");
 
-int b = int.Parse(Console.ReadLine());
-int c = int.Parse(Console.ReadLine());
+Console.WriteLine(name);
+Console.WriteLine(age);
+Console.WriteLine(resultado);
 
-Console.WriteLine(c+b);
+
+
 

@@ -1,4 +1,4 @@
-﻿Console.WriteLine("Digite seu nome");
+Console.WriteLine("Digite seu nome");
 var name = Console.ReadLine();
 Console.WriteLine("Digite sua Idade");
 var age = Console.ReadLine();

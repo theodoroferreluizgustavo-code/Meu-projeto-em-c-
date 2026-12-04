@@ -1,0 +1,65 @@
+
+Console.WriteLine("Digite seu nome, por favor!");
+string name = Console.ReadLine();
+
+
+Console.WriteLine("Quanto você possui na conta?");
+double money = double.Parse(Console.ReadLine());
+
+
+
+Console.WriteLine("===== CAIXA ELETRÔNICO =====");
+Console.WriteLine("1 - Consultar saldo");
+Console.WriteLine("2 - Depositar dinheiro");
+Console.WriteLine("3 - Sacar dinheiro");
+
+var opcao = Console.ReadLine();
+
+// OPÇÃO 1 - CONSULTAR SALDO
+if (opcao == "1")
+{
+    Console.WriteLine($"Seu saldo é: {money}");
+}
+
+// OPÇÃO 2 - DEPOSITAR DINHEIRO
+else if (opcao == "2")
+{
+    Console.WriteLine("Quanto você gostaria de depositar?");
+    double deposito = double.Parse(Console.ReadLine());
+
+    if (deposito <= 0)
+    {
+        Console.WriteLine("Não é possível depositar valores menores ou iguais a zero");
+    }
+    else
+    {
+        money += deposito;
+        Console.WriteLine($"Agora você tem {money}");
+    }
+}
+
+// OPÇÃO 3 - SACAR DINHEIRO
+else if (opcao == "3")
+{
+    Console.WriteLine("Quanto você quer sacar?");
+    double saque = double.Parse(Console.ReadLine());
+
+    if (saque <= 0)
+    {
+        Console.WriteLine("Digite um valor válido");
+    }
+    else if (saque > money)
+    {
+        Console.WriteLine("Saldo insuficiente");
+    }
+    else
+    {
+        money -= saque;
+        Console.WriteLine($"Você atualmente tem: {money}");
+    }
+}
+
+else
+{
+    Console.WriteLine("Não existe essa opção");
+}
